@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Wheather Power BI Project"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0e79101c-801a-426d-b274-f5e444b4b43b"
+  }
+}

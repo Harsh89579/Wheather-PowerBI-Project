@@ -1,0 +1,576 @@
+{
+  "config": "{\"version\":\"5.65\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"type\":2,\"version\":\"5.59\"},\"customTheme\":{\"name\":\"Custom954058919153737.json\",\"type\":1,\"version\":\"5.65\"}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"filterPaneHiddenInEditMode\":false,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"visible\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}",
+  "filters": "[]",
+  "layoutOptimization": 1,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Custom954058919153737.json",
+            "path": "Custom954058919153737.json",
+            "type": 201
+          },
+          {
+            "name": "Group_2_(28)_(2)03963052495806041.png",
+            "path": "Group_2_(28)_(2)03963052495806041.png",
+            "type": 100
+          },
+          {
+            "name": "humidity9039965855998573.png",
+            "path": "humidity9039965855998573.png",
+            "type": 100
+          },
+          {
+            "name": "location_(2)888013421161441.png",
+            "path": "location_(2)888013421161441.png",
+            "type": 100
+          },
+          {
+            "name": "rain845726096011114.png",
+            "path": "rain845726096011114.png",
+            "type": 100
+          },
+          {
+            "name": "sunrise8253153695409008.png",
+            "path": "sunrise8253153695409008.png",
+            "type": 100
+          },
+          {
+            "name": "sunrise_(1)7649405514247118.png",
+            "path": "sunrise_(1)7649405514247118.png",
+            "type": 100
+          },
+          {
+            "name": "thermometer_(1)9149655581441654.png",
+            "path": "thermometer_(1)9149655581441654.png",
+            "type": 100
+          },
+          {
+            "name": "uv-index575569763269412.png",
+            "path": "uv-index575569763269412.png",
+            "type": 100
+          },
+          {
+            "name": "visibility03972509345315234.png",
+            "path": "visibility03972509345315234.png",
+            "type": 100
+          },
+          {
+            "name": "windy9806534148262804.png",
+            "path": "windy9806534148262804.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Group 2 (28) (2).png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Group_2_(28)_(2)03963052495806041.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Normal'\"}}}}}}}]}}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "4fc3dd9e84a215323dae",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"00be7e53781dc1a5a23f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":290.43865202684367,\"y\":382.3121031781922,\"z\":10000,\"width\":106.69174972414666,\"height\":60.7550241484724,\"tabOrder\":9}},{\"id\":1,\"position\":{\"x\":129,\"y\":889,\"z\":10000,\"width\":106.69174972414666,\"height\":60.7550241484724,\"tabOrder\":9}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Wind Speed'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'right'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.76,
+          "width": 106.69,
+          "x": 290.44,
+          "y": 382.31,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"0a5e8137cdde82927668\",\"layouts\":[{\"id\":0,\"position\":{\"x\":761.2640397957847,\"y\":402.9511716193219,\"z\":44000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":43}},{\"id\":1,\"position\":{\"x\":252,\"y\":35,\"z\":44000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":43}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 16.89,
+          "width": 16.89,
+          "x": 761.26,
+          "y": 402.95,
+          "z": 44000.00
+        },
+        {
+          "config": "{\"name\":\"0ae28d370d2ca465c316\",\"layouts\":[{\"id\":0,\"position\":{\"x\":906.0369158266789,\"y\":579.0915041235763,\"z\":48000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":47}},{\"id\":1,\"position\":{\"x\":302,\"y\":60,\"z\":48000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":47}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"NO2 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 16.89,
+          "width": 16.89,
+          "x": 906.04,
+          "y": 579.09,
+          "z": 48000.00
+        },
+        {
+          "config": "{\"name\":\"1253b3a27db95428fd8d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":80.63602634966306,\"y\":490.01892935564473,\"z\":14000,\"width\":107.92821988339517,\"height\":60.78715832513061,\"tabOrder\":13}},{\"id\":1,\"position\":{\"x\":212,\"y\":1216,\"z\":14000,\"width\":107.92821988339517,\"height\":60.78715832513061,\"tabOrder\":13}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Humidity'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.79,
+          "width": 107.93,
+          "x": 80.64,
+          "y": 490.02,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"13b1c1170d94d7b1174d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":27.748134572588032,\"y\":295.5779552297421,\"z\":2000,\"width\":387.26744338264166,\"height\":63.94135358031156,\"tabOrder\":0}},{\"id\":1,\"position\":{\"x\":0,\"y\":828,\"z\":2000,\"width\":324,\"height\":53.49532710280374,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Location.location.name\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"Location\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"location.name\"},\"Name\":\"Location.location.name\",\"NativeReferenceName\":\"location.name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{}}],\"layout\":[{\"properties\":{\"rowCount\":{\"expr\":{\"Literal\":{\"Value\":\"1L\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"Location\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"location.name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Lucknow'\"}}]]}}}]}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"overFlow\":[{\"properties\":{\"overFlowDirection\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"overFlowStyle\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"shapeCustomRectangle\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRoundedByPixel'\"}}},\"rectangleRoundedCurveCustomStyle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}],\"actionState\":[{\"properties\":{\"IsButtonsAdvanced\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"id\":\"selection:selected\"}},{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0}}}}}},\"selector\":{\"id\":\"interaction:hover\"}}],\"fillCustom\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"75D\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"id\":\"selection:selected\"}},{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}},\"selector\":{\"id\":\"interaction:hover\"}},{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0.4}}}}}},\"selector\":{\"id\":\"interaction:rest\"}}],\"value\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#CF5018'\"}}}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"italic\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"underline\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"interaction:hover\"}},{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"italic\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"selection:selected\"}}],\"label\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"id\":\"selection:selected\"}},{\"properties\":{\"field\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"curr_temp_c\"}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"id\":\"selection:selected\",\"hierarchyMatching\":1}},{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#F6EAE5'\"}}}}}},\"selector\":{\"id\":\"interaction:rest\"}},{\"properties\":{\"field\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"curr_temp_c\"}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"id\":\"interaction:rest\",\"hierarchyMatching\":1}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 63.94,
+          "width": 387.27,
+          "x": 27.75,
+          "y": 295.58,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"14f70e21113425c10f4e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":776.947768032465,\"y\":380.02879958109696,\"z\":38000,\"width\":89.27660688571802,\"height\":71.17999738185625,\"tabOrder\":37}},{\"id\":1,\"position\":{\"x\":68,\"y\":1018,\"z\":38000,\"width\":89.27660688571802,\"height\":71.17999738185625,\"tabOrder\":37}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.pm10)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm10\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.pm10)\",\"NativeReferenceName\":\"PM10\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm10\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.pm10)\":{\"displayName\":\"PM10\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 71.18,
+          "width": 89.28,
+          "x": 776.95,
+          "y": 380.03,
+          "z": 38000.00
+        },
+        {
+          "config": "{\"name\":\"20e8335f739c607d3f41\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1096.5540943870628,\"y\":182.26507244541722,\"z\":30000,\"width\":121.5100482969448,\"height\":66.68234357759167,\"tabOrder\":29}},{\"id\":1,\"position\":{\"x\":130,\"y\":553,\"z\":30000,\"width\":121.5100482969448,\"height\":66.68234357759167,\"tabOrder\":29}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Forcast day data\"}},\"Property\":\"Sunrise_date\"}},\"Function\":3}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 66.68,
+          "width": 121.51,
+          "x": 1096.55,
+          "y": 182.27,
+          "z": 30000.00
+        },
+        {
+          "config": "{\"name\":\"2187056c14b330d4432c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":700.9420081162456,\"y\":389.68032464982326,\"z\":50000,\"width\":60.3220316795392,\"height\":261.79761748920015,\"tabOrder\":49}},{\"id\":1,\"position\":{\"x\":0,\"y\":1018,\"z\":50000,\"width\":60.3220316795392,\"height\":261.79761748920015,\"tabOrder\":49}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'line'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}},\"angle\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.2}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.4}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 261.80,
+          "width": 60.32,
+          "x": 700.94,
+          "y": 389.68,
+          "z": 50000.00
+        },
+        {
+          "config": "{\"name\":\"28f5a97b26c1fdc8c3eb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":234.1291174502107,\"y\":603.1047519128846,\"z\":20000,\"width\":57.791364433912776,\"height\":54.82770471935314,\"tabOrder\":19}},{\"id\":1,\"position\":{\"x\":230,\"y\":958,\"z\":20000,\"width\":57.791364433912776,\"height\":54.82770471935314,\"tabOrder\":19}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"rain845726096011114.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 54.83,
+          "width": 57.79,
+          "x": 234.13,
+          "y": 603.10,
+          "z": 20000.00
+        },
+        {
+          "config": "{\"name\":\"36c072fba06ebe72dad8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":45.2831705723714,\"y\":32.93321496172465,\"z\":7000,\"width\":38.422084122012095,\"height\":27.444345801437212,\"tabOrder\":6}},{\"id\":1,\"position\":{\"x\":0,\"y\":0,\"z\":7000,\"width\":38.422084122012095,\"height\":27.444345801437212,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"location_(2)888013421161441.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 27.44,
+          "width": 38.42,
+          "x": 45.28,
+          "y": 32.93,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"36dd5a7013eed8995e78\",\"layouts\":[{\"id\":0,\"position\":{\"x\":28.15476728831648,\"y\":610.5139011992836,\"z\":18000,\"width\":47.41855543295407,\"height\":50.3822151475137,\"tabOrder\":17}},{\"id\":1,\"position\":{\"x\":244,\"y\":889,\"z\":18000,\"width\":47.41855543295407,\"height\":50.3822151475137,\"tabOrder\":17}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"uv-index575569763269412.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 50.38,
+          "width": 47.42,
+          "x": 28.15,
+          "y": 610.51,
+          "z": 18000.00
+        },
+        {
+          "config": "{\"name\":\"4324977e32ade6f981bd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":447.51261689850406,\"y\":127.43736772606407,\"z\":28000,\"width\":561.6135159090497,\"height\":231.1654577356511,\"tabOrder\":27}},{\"id\":1,\"position\":{\"x\":0,\"y\":305,\"z\":28000,\"width\":324,\"height\":180,\"tabOrder\":27}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Forcast day data.forecast.forecastday.day.avgtemp_c)\"}],\"Category\":[{\"queryRef\":\"Forcast day data.Day_Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Forcast day data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"forecast.forecastday.day.avgtemp_c\"}},\"Function\":0},\"Name\":\"Sum(Forcast day data.forecast.forecastday.day.avgtemp_c)\",\"NativeReferenceName\":\"Sum of forecast.forecastday.day.avgtemp_c\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Day_Name\"},\"Name\":\"Forcast day data.Day_Name\",\"NativeReferenceName\":\"Day_Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{}}],\"layout\":[{\"properties\":{}}],\"categoryAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Forcast day data.forecast.forecastday.day.avgtemp_c)\"}}],\"lineStyles\":[{\"properties\":{\"showMarker\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"strokeWidth\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}},{\"properties\":{\"dynamicLabelValue\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"forcast_temp_c\"}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"highlightMatching\":1}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Forecast Wheather'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 231.17,
+          "width": 561.61,
+          "x": 447.51,
+          "y": 127.44,
+          "z": 28000.00
+        },
+        {
+          "config": "{\"name\":\"4491a6f92be8c22c85d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":494.64065977222145,\"y\":500.6728629401754,\"z\":51000,\"width\":90.4830475193088,\"height\":72.38643801544704,\"tabOrder\":50}},{\"id\":1,\"position\":{\"x\":57.17647058823529,\"y\":1834.5714285714284,\"z\":51000,\"width\":204.20168067226885,\"height\":163.36134453781509,\"tabOrder\":50}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.pm10)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm10\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.pm10)\",\"NativeReferenceName\":\"PM10\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm10\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.pm10)\":{\"displayName\":\"PM10\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"AQI_Status\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 72.39,
+          "width": 90.48,
+          "x": 494.64,
+          "y": 500.67,
+          "z": 51000.00
+        },
+        {
+          "config": "{\"name\":\"4a7e33c16482881fb49a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":260.8020548812474,\"y\":414.91236003834814,\"z\":22000,\"width\":136.32834686974294,\"height\":57.791364433912776,\"tabOrder\":21}},{\"id\":1,\"position\":{\"x\":68,\"y\":1216,\"z\":22000,\"width\":136.32834686974294,\"height\":57.791364433912776,\"tabOrder\":21}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measure.Wind_Speed\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Wind_Speed\"},\"Name\":\"_Measure.Wind_Speed\",\"NativeReferenceName\":\"Wind_Speed\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.wind_kph\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 57.79,
+          "width": 136.33,
+          "x": 260.80,
+          "y": 414.91,
+          "z": 22000.00
+        },
+        {
+          "config": "{\"name\":\"4af68613ba29de48aede\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1034.3172403813107,\"y\":122.99187815422462,\"z\":29000,\"width\":222.2744785919722,\"height\":51.86404500479352,\"tabOrder\":28}},{\"id\":1,\"position\":{\"x\":0,\"y\":493,\"z\":29000,\"width\":222.2744785919722,\"height\":51.86404500479352,\"tabOrder\":28}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sunrise and Sunset'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 51.86,
+          "width": 222.27,
+          "x": 1034.32,
+          "y": 122.99,
+          "z": 29000.00
+        },
+        {
+          "config": "{\"name\":\"4b8763c05befb9efc5e8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":45.2831705723714,\"y\":101.54407946531768,\"z\":8000,\"width\":102.91629675538954,\"height\":112.52181778589257,\"tabOrder\":7}},{\"id\":1,\"position\":{\"x\":0,\"y\":184,\"z\":8000,\"width\":102.91629675538954,\"height\":112.52181778589257,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Min(current data.current.condition.icon)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.condition.icon\"}},\"Function\":3},\"Name\":\"Min(current data.current.condition.icon)\",\"NativeReferenceName\":\"First current.condition.icon\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"value\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"label\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}],\"image\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"imageType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageUrl'\"}}},\"imageUrl\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"current data\"}},\"Property\":\"current.condition.icon\"}},\"Function\":3}}}},\"selector\":{\"id\":\"default\"}}],\"fillCustom\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"background\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"foreground\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 112.52,
+          "width": 102.92,
+          "x": 45.28,
+          "y": 101.54,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"4dfd0242bc0734e3498e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":51.86404500479352,\"y\":529.0132590488938,\"z\":26000,\"width\":109.65540943870629,\"height\":48.900385290233885,\"tabOrder\":25}},{\"id\":1,\"position\":{\"x\":195,\"y\":2060,\"z\":26000,\"width\":129,\"height\":57.52702702702703,\"tabOrder\":25}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.humidity)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.humidity\"}},\"Function\":0},\"Name\":\"Sum(current data.current.humidity)\",\"NativeReferenceName\":\"Sum of current.humidity\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.humidity\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 48.90,
+          "width": 109.66,
+          "x": 51.86,
+          "y": 529.01,
+          "z": 26000.00
+        },
+        {
+          "config": "{\"name\":\"5216bd2effca5578eae4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1096.5540943870628,\"y\":288.95682216956385,\"z\":31000,\"width\":111.1372392959861,\"height\":53.34587486207333,\"tabOrder\":30}},{\"id\":1,\"position\":{\"x\":205,\"y\":752,\"z\":31000,\"width\":111.1372392959861,\"height\":53.34587486207333,\"tabOrder\":30}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Forcast day data\"}},\"Property\":\"Sunset_date\"}},\"Function\":3}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 53.35,
+          "width": 111.14,
+          "x": 1096.55,
+          "y": 288.96,
+          "z": 31000.00
+        },
+        {
+          "config": "{\"name\":\"54b101b83f3e2c7b2f9b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":429.7306586111463,\"y\":13.336468715518333,\"z\":27000,\"width\":826.8610603621366,\"height\":109.65540943870629,\"tabOrder\":26}},{\"id\":1,\"position\":{\"x\":0,\"y\":133,\"z\":27000,\"width\":324,\"height\":42.96774193548387,\"tabOrder\":26}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Forcast day data.Day_Name\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Forcast day data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Day_Name\"},\"Name\":\"Forcast day data.Day_Name\",\"NativeReferenceName\":\"Day_Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{}}],\"layout\":[{\"properties\":{\"rowCount\":{\"expr\":{\"Literal\":{\"Value\":\"1L\"}}},\"columnCount\":{\"expr\":{\"Literal\":{\"Value\":\"7L\"}}}}}],\"fillCustom\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}},\"selector\":{\"id\":\"default\"}}],\"value\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.2}}}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}}},\"selector\":{\"id\":\"default\"}}],\"image\":[{\"properties\":{\"image\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Forcast day data\"}},\"Property\":\"forecast.forecastday.day.condition.icon\"}},\"Function\":3}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"id\":\"default\",\"hierarchyMatching\":1}},{\"properties\":{},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"id\":\"selection:selected\",\"hierarchyMatching\":1}},{\"properties\":{\"imageFit\":{\"expr\":{\"Literal\":{\"Value\":\"'Normal'\"}}}},\"selector\":{\"id\":\"default\"}}],\"label\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'aboveValue'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Bold'', wf_segoe-ui_bold, helvetica, arial, sans-serif'\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"field\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"forcast_temp_c\"}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"id\":\"default\",\"hierarchyMatching\":1}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 109.66,
+          "width": 826.86,
+          "x": 429.73,
+          "y": 13.34,
+          "z": 27000.00
+        },
+        {
+          "config": "{\"name\":\"59e6f4a1fde578e00199\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1100.9995839589023,\"y\":262.2838847385272,\"z\":33000,\"width\":111.1372392959861,\"height\":53.34587486207333,\"tabOrder\":32}},{\"id\":1,\"position\":{\"x\":111,\"y\":247,\"z\":33000,\"width\":111.1372392959861,\"height\":53.34587486207333,\"tabOrder\":32}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sunset'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.2}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 53.35,
+          "width": 111.14,
+          "x": 1101.00,
+          "y": 262.28,
+          "z": 33000.00
+        },
+        {
+          "config": "{\"name\":\"600d330158126dffb8fd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":237.3935911824319,\"y\":382.8486239300491,\"z\":19000,\"width\":56.26090889294628,\"height\":60.37756076316187,\"tabOrder\":18}},{\"id\":1,\"position\":{\"x\":260,\"y\":553,\"z\":19000,\"width\":56.26090889294628,\"height\":60.37756076316187,\"tabOrder\":18}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"windy9806534148262804.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.38,
+          "width": 56.26,
+          "x": 237.39,
+          "y": 382.85,
+          "z": 19000.00
+        },
+        {
+          "config": "{\"name\":\"6924f1cd373256387956\",\"layouts\":[{\"id\":0,\"position\":{\"x\":761.2640397957847,\"y\":582.7108260243486,\"z\":45000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":44}},{\"id\":1,\"position\":{\"x\":277,\"y\":60,\"z\":45000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":44}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"CO Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 16.89,
+          "width": 16.89,
+          "x": 761.26,
+          "y": 582.71,
+          "z": 45000.00
+        },
+        {
+          "config": "{\"name\":\"7bce16267dcab37d3e87\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1034.3172403813107,\"y\":379.3484434636326,\"z\":36000,\"width\":222.2744785919722,\"height\":306.73878045692163,\"tabOrder\":35}},{\"id\":1,\"position\":{\"x\":0,\"y\":1288,\"z\":36000,\"width\":324.00000000000006,\"height\":446.4,\"tabOrder\":35}}],\"singleVisual\":{\"visualType\":\"hundredPercentStackedBarChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(Forcast day data.forecast.forecastday.day.daily_chance_of_rain)\"},{\"queryRef\":\"_Measure.Left_Value_current\"}],\"Category\":[{\"queryRef\":\"Forcast day data.Day_Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Forcast day data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"forecast.forecastday.day.daily_chance_of_rain\"}},\"Function\":0},\"Name\":\"Sum(Forcast day data.forecast.forecastday.day.daily_chance_of_rain)\",\"NativeReferenceName\":\"Sum of forecast.forecastday.day.daily_chance_of_rain\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Day_Name\"},\"Name\":\"Forcast day data.Day_Name\",\"NativeReferenceName\":\"Day_Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Left_Value_current\"},\"Name\":\"_Measure.Left_Value_current\",\"NativeReferenceName\":\"Left_Value_current\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"maxMarginFactor\":{\"expr\":{\"Literal\":{\"Value\":\"36L\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Forcast day data.forecast.forecastday.day.avgtemp_c)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}}}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"Sum(Forcast day data.forecast.forecastday.day.daily_chance_of_rain)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}},\"borderShow\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"borderColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}},\"fillTransparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}},\"borderSize\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"metadata\":\"_Measure.Left_Value_current\"}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}},{\"properties\":{\"dynamicLabelValue\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"forcast_temp_c\"}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"highlightMatching\":1}}],\"legend\":[{\"properties\":{\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Chance of Rain'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#9C8888'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 306.74,
+          "width": 222.27,
+          "x": 1034.32,
+          "y": 379.35,
+          "z": 36000.00
+        },
+        {
+          "config": "{\"name\":\"82106d7390d23d1ca553\",\"layouts\":[{\"id\":0,\"position\":{\"x\":32.93321496172465,\"y\":388.3374930903365,\"z\":16000,\"width\":50.77203973265884,\"height\":48.02760515251512,\"tabOrder\":15}},{\"id\":1,\"position\":{\"x\":193,\"y\":35,\"z\":16000,\"width\":50.77203973265884,\"height\":48.02760515251512,\"tabOrder\":15}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"visibility03972509345315234.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 48.03,
+          "width": 50.77,
+          "x": 32.93,
+          "y": 388.34,
+          "z": 16000.00
+        },
+        {
+          "config": "{\"name\":\"8aabc6021e73c2257644\",\"layouts\":[{\"id\":0,\"position\":{\"x\":910.862678361042,\"y\":464.47964393245184,\"z\":41000,\"width\":90.4830475193088,\"height\":72.38643801544704,\"tabOrder\":40}},{\"id\":1,\"position\":{\"x\":97,\"y\":2060,\"z\":41000,\"width\":90.4830475193088,\"height\":72.38643801544704,\"tabOrder\":40}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.pm2_5)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm2_5\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.pm2_5)\",\"NativeReferenceName\":\"PM2.5\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm2_5\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.pm2_5)\":{\"displayName\":\"PM2.5\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 72.39,
+          "width": 90.48,
+          "x": 910.86,
+          "y": 464.48,
+          "z": 41000.00
+        },
+        {
+          "config": "{\"name\":\"8d441f5f1af72b7e02d3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268.2112041676465,\"y\":491.9675126168985,\"z\":11000,\"width\":114.10089901054573,\"height\":54.82770471935314,\"tabOrder\":10}},{\"id\":1,\"position\":{\"x\":180,\"y\":1159,\"z\":11000,\"width\":114.10089901054573,\"height\":54.82770471935314,\"tabOrder\":10}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pressure'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 54.83,
+          "width": 114.10,
+          "x": 268.21,
+          "y": 491.97,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"9299948cdce306221d1f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":906.0369158266789,\"y\":487.40201597067676,\"z\":49000,\"width\":16.890168870270976,\"height\":15.683728236680192,\"tabOrder\":48}},{\"id\":1,\"position\":{\"x\":252,\"y\":60,\"z\":49000,\"width\":16.890168870270976,\"height\":15.683728236680192,\"tabOrder\":48}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM2.5 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 15.68,
+          "width": 16.89,
+          "x": 906.04,
+          "y": 487.40,
+          "z": 49000.00
+        },
+        {
+          "config": "{\"name\":\"94b916588c76fde4eb0d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":776.947768032465,\"y\":558.5820133525331,\"z\":43000,\"width\":94.10236942008116,\"height\":79.62508181699175,\"tabOrder\":42}},{\"id\":1,\"position\":{\"x\":0,\"y\":2210,\"z\":43000,\"width\":94.10236942008116,\"height\":79.62508181699175,\"tabOrder\":42}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.co)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.co\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.co)\",\"NativeReferenceName\":\"CO\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.co\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.co)\":{\"displayName\":\"CO\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 79.63,
+          "width": 94.10,
+          "x": 776.95,
+          "y": 558.58,
+          "z": 43000.00
+        },
+        {
+          "config": "{\"name\":\"9c58f6a95d90cb8baf3e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":467.3219658976931,\"y\":611.1133400200601,\"z\":51001,\"width\":294.00200601805415,\"height\":60.34102306920762,\"tabOrder\":53}},{\"id\":1,\"position\":{\"x\":0,\"y\":2367,\"z\":51001,\"width\":294.00200601805415,\"height\":60.34102306920762,\"tabOrder\":53}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"AQI_Suggestion\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.34,
+          "width": 294.00,
+          "x": 467.32,
+          "y": 611.11,
+          "z": 51001.00
+        },
+        {
+          "config": "{\"name\":\"9ddf73740b18a6764c4a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":35.563916574715556,\"y\":497.89483204601777,\"z\":15000,\"width\":44.45489571839444,\"height\":44.45489571839444,\"tabOrder\":14}},{\"id\":1,\"position\":{\"x\":230,\"y\":247,\"z\":15000,\"width\":44.45489571839444,\"height\":44.45489571839444,\"tabOrder\":14}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"humidity9039965855998573.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 44.45,
+          "width": 44.45,
+          "x": 35.56,
+          "y": 497.89,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"9f36208a7b2573a7e4ca\",\"layouts\":[{\"id\":0,\"position\":{\"x\":82.98247200766963,\"y\":606.0684116274442,\"z\":13000,\"width\":108.17357958142648,\"height\":60.7550241484724,\"tabOrder\":12}},{\"id\":1,\"position\":{\"x\":102,\"y\":2210,\"z\":13000,\"width\":108.17357958142648,\"height\":60.7550241484724,\"tabOrder\":12}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'UV Index'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.76,
+          "width": 108.17,
+          "x": 82.98,
+          "y": 606.07,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"a2d5796b85bb08d31340\",\"layouts\":[{\"id\":0,\"position\":{\"x\":42.97306586111463,\"y\":652.0051372031185,\"z\":23000,\"width\":127.43736772606407,\"height\":40.009406146554994,\"tabOrder\":22}},{\"id\":1,\"position\":{\"x\":177,\"y\":91,\"z\":23000,\"width\":127.43736772606407,\"height\":40.009406146554994,\"tabOrder\":22}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.uv)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.uv\"}},\"Function\":0},\"Name\":\"Sum(current data.current.uv)\",\"NativeReferenceName\":\"Sum of current.uv\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.uv\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 40.01,
+          "width": 127.44,
+          "x": 42.97,
+          "y": 652.01,
+          "z": 23000.00
+        },
+        {
+          "config": "{\"name\":\"ab383181807f4c017426\",\"layouts\":[{\"id\":0,\"position\":{\"x\":779.3606492996465,\"y\":468.0989658332242,\"z\":40000,\"width\":89.27660688571802,\"height\":72.38643801544704,\"tabOrder\":39}},{\"id\":1,\"position\":{\"x\":0,\"y\":2060,\"z\":40000,\"width\":89.27660688571802,\"height\":72.38643801544704,\"tabOrder\":39}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.so2)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.so2\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.so2)\",\"NativeReferenceName\":\"SO2\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.so2\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.so2)\":{\"displayName\":\"SO2\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 72.39,
+          "width": 89.28,
+          "x": 779.36,
+          "y": 468.10,
+          "z": 40000.00
+        },
+        {
+          "config": "{\"name\":\"b1123da291dc193c7205\",\"layouts\":[{\"id\":0,\"position\":{\"x\":83.7052546943835,\"y\":26.07212851136535,\"z\":5000,\"width\":185.2493341597012,\"height\":41.16651870215582,\"tabOrder\":4}},{\"id\":1,\"position\":{\"x\":15,\"y\":22,\"z\":5000,\"width\":185,\"height\":41,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Location\"}},\"Property\":\"location.name\"}},\"Function\":3}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 41.17,
+          "width": 185.25,
+          "x": 83.71,
+          "y": 26.07,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"b47713d63bd7a93a4296\",\"layouts\":[{\"id\":0,\"position\":{\"x\":57.63312618301814,\"y\":179.76046499941373,\"z\":3000,\"width\":236.02137389236003,\"height\":67.23864721352116,\"tabOrder\":2}},{\"id\":1,\"position\":{\"x\":0,\"y\":628,\"z\":3000,\"width\":236.02137389236003,\"height\":67.23864721352116,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"curr_temp_c\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"35D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Bold'', wf_segoe-ui_bold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 67.24,
+          "width": 236.02,
+          "x": 57.63,
+          "y": 179.76,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"b9631e802e4de31a6135\",\"layouts\":[{\"id\":0,\"position\":{\"x\":83.7052546943835,\"y\":382.8486239300491,\"z\":9000,\"width\":120.75512152632373,\"height\":60.37756076316187,\"tabOrder\":8}},{\"id\":1,\"position\":{\"x\":0,\"y\":889,\"z\":9000,\"width\":120.75512152632373,\"height\":60.37756076316187,\"tabOrder\":8}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Visibility'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.38,
+          "width": 120.76,
+          "x": 83.71,
+          "y": 382.85,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"be7ec01d3c2ae0a7e8cd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1096.5540943870628,\"y\":149.6648155852613,\"z\":32000,\"width\":121.5100482969448,\"height\":66.68234357759167,\"tabOrder\":31}},{\"id\":1,\"position\":{\"x\":0,\"y\":553,\"z\":32000,\"width\":121.5100482969448,\"height\":66.68234357759167,\"tabOrder\":31}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sunrise'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.2}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 66.68,
+          "width": 121.51,
+          "x": 1096.55,
+          "y": 149.66,
+          "z": 32000.00
+        },
+        {
+          "config": "{\"name\":\"c1f5b7fe96cfd33d2445\",\"layouts\":[{\"id\":0,\"position\":{\"x\":469.305406466815,\"y\":459.65388139808874,\"z\":0,\"width\":143.5664353973033,\"height\":137.53423222934939,\"tabOrder\":51}},{\"id\":1,\"position\":{\"x\":0,\"y\":1742,\"z\":0,\"width\":323.99999999999994,\"height\":310.3865546218487,\"tabOrder\":51}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"_Measure.Left_value_PM10\"},{\"queryRef\":\"Sum(current data.current.air_quality.pm10)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.pm10\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.pm10)\",\"NativeReferenceName\":\"PM10\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Left_value_PM10\"},\"Name\":\"_Measure.Left_value_PM10\",\"NativeReferenceName\":\"Left_value_PM10\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Left_value_PM10\"}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.pm10)\":{\"displayName\":\"PM10\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}},\"selector\":{\"metadata\":\"_Measure.Left_value_PM10\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.5}}}}}},\"selector\":{\"metadata\":\"Sum(current data.current.air_quality.pm10)\"}}],\"slices\":[{\"properties\":{\"innerRadiusRatio\":{\"expr\":{\"Literal\":{\"Value\":\"89L\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 137.53,
+          "width": 143.57,
+          "x": 469.31,
+          "y": 459.65,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"c695782c6a066a39a0e7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":57.791364433912776,\"y\":417.8760197529078,\"z\":21000,\"width\":103.72809000958704,\"height\":48.900385290233885,\"tabOrder\":20}},{\"id\":1,\"position\":{\"x\":68,\"y\":1159,\"z\":21000,\"width\":103.72809000958704,\"height\":48.900385290233885,\"tabOrder\":20}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measure.Visibility\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Visibility\"},\"Name\":\"_Measure.Visibility\",\"NativeReferenceName\":\"Visibility\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.vis_km\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 48.90,
+          "width": 103.73,
+          "x": 57.79,
+          "y": 417.88,
+          "z": 21000.00
+        },
+        {
+          "config": "{\"name\":\"cbb1a4dcd869f5fdaa29\",\"layouts\":[{\"id\":0,\"position\":{\"x\":967.634896803719,\"y\":254.87473545212814,\"z\":34000,\"width\":197.08337101821536,\"height\":68.16417343487147,\"tabOrder\":33}},{\"id\":1,\"position\":{\"x\":0,\"y\":752,\"z\":34000,\"width\":197.08337101821536,\"height\":68.16417343487147,\"tabOrder\":33}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"sunrise_(1)7649405514247118.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 68.16,
+          "width": 197.08,
+          "x": 967.63,
+          "y": 254.87,
+          "z": 34000.00
+        },
+        {
+          "config": "{\"name\":\"d07aead24ed4569a56ea\",\"layouts\":[{\"id\":0,\"position\":{\"x\":208.5770280909228,\"y\":26.07212851136535,\"z\":6000,\"width\":168.78272667883886,\"height\":41.16651870215582,\"tabOrder\":5}},{\"id\":1,\"position\":{\"x\":0,\"y\":84,\"z\":6000,\"width\":168.78272667883886,\"height\":41.16651870215582,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"Last_Updated_Date_curr\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'right'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 41.17,
+          "width": 168.78,
+          "x": 208.58,
+          "y": 26.07,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"d431adabd9da67991c63\",\"layouts\":[{\"id\":0,\"position\":{\"x\":761.2640397957847,\"y\":487.40201597067676,\"z\":46000,\"width\":16.890168870270976,\"height\":15.683728236680192,\"tabOrder\":45}},{\"id\":1,\"position\":{\"x\":302,\"y\":35,\"z\":46000,\"width\":16.890168870270976,\"height\":15.683728236680192,\"tabOrder\":45}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"SO2 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 15.68,
+          "width": 16.89,
+          "x": 761.26,
+          "y": 487.40,
+          "z": 46000.00
+        },
+        {
+          "config": "{\"name\":\"da5137738b04643842a5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":241.5382667366098,\"y\":499.3766619032976,\"z\":17000,\"width\":48.900385290233885,\"height\":47.41855543295407,\"tabOrder\":16}},{\"id\":1,\"position\":{\"x\":230,\"y\":493,\"z\":17000,\"width\":48.900385290233885,\"height\":47.41855543295407,\"tabOrder\":16}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"thermometer_(1)9149655581441654.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 47.42,
+          "width": 48.90,
+          "x": 241.54,
+          "y": 499.38,
+          "z": 17000.00
+        },
+        {
+          "config": "{\"name\":\"dfc0ab3ff7aca3c1f1ac\",\"layouts\":[{\"id\":0,\"position\":{\"x\":914.4820002618143,\"y\":386.0610027490509,\"z\":39000,\"width\":82.03796308417331,\"height\":68.76711611467469,\"tabOrder\":38}},{\"id\":1,\"position\":{\"x\":165,\"y\":1018,\"z\":39000,\"width\":159,\"height\":133.27941176470588,\"tabOrder\":38}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.o3)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.o3\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.o3)\",\"NativeReferenceName\":\"O3\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.o3\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.o3)\":{\"displayName\":\"O3\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 68.77,
+          "width": 82.04,
+          "x": 914.48,
+          "y": 386.06,
+          "z": 39000.00
+        },
+        {
+          "config": "{\"name\":\"ea829fbe5f8377bfe4b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":280.065843025885,\"y\":600.1410921983249,\"z\":12000,\"width\":106.69174972414666,\"height\":60.7550241484724,\"tabOrder\":11}},{\"id\":1,\"position\":{\"x\":0,\"y\":2298,\"z\":12000,\"width\":106.69174972414666,\"height\":60.7550241484724,\"tabOrder\":11}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Precipitation'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'right'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 60.76,
+          "width": 106.69,
+          "x": 280.07,
+          "y": 600.14,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"ebb4e340692350313da5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":477.7504909019505,\"y\":465.68608456604267,\"z\":1000,\"width\":124.26338525985076,\"height\":121.85050399266919,\"tabOrder\":52}},{\"id\":1,\"position\":{\"x\":19.05882352941185,\"y\":1755.6134453781513,\"z\":1000,\"width\":280.4369747899159,\"height\":274.9915966386554,\"tabOrder\":52}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"81D\"}}},\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"PM10 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 121.85,
+          "width": 124.26,
+          "x": 477.75,
+          "y": 465.69,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"ec46ccdd6f6c075e1b01\",\"layouts\":[{\"id\":0,\"position\":{\"x\":265.24754445308685,\"y\":646.0778177739992,\"z\":24000,\"width\":102.24626015230722,\"height\":40.009406146554994,\"tabOrder\":23}},{\"id\":1,\"position\":{\"x\":166,\"y\":2140,\"z\":24000,\"width\":158,\"height\":61.826086956521735,\"tabOrder\":23}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measure.Precipitation\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Precipitation\"},\"Name\":\"_Measure.Precipitation\",\"NativeReferenceName\":\"Precipitation\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.precip_in\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 40.01,
+          "width": 102.25,
+          "x": 265.25,
+          "y": 646.08,
+          "z": 24000.00
+        },
+        {
+          "config": "{\"name\":\"eef5d33939ad8ecfffb0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":972.0803863755584,\"y\":160.03762458621998,\"z\":35000,\"width\":185.22873215997683,\"height\":54.82770471935314,\"tabOrder\":34}},{\"id\":1,\"position\":{\"x\":111,\"y\":184,\"z\":35000,\"width\":185.22873215997683,\"height\":54.82770471935314,\"tabOrder\":34}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"sunrise8253153695409008.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 54.83,
+          "width": 185.23,
+          "x": 972.08,
+          "y": 160.04,
+          "z": 35000.00
+        },
+        {
+          "config": "{\"name\":\"f1384ee965cf5fed637d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":429.7306586111463,\"y\":379.3484434636326,\"z\":37000,\"width\":222.2744785919722,\"height\":51.86404500479352,\"tabOrder\":36}},{\"id\":1,\"position\":{\"x\":0,\"y\":958,\"z\":37000,\"width\":222.2744785919722,\"height\":51.86404500479352,\"tabOrder\":36}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Air Quality Index'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 51.86,
+          "width": 222.27,
+          "x": 429.73,
+          "y": 379.35,
+          "z": 37000.00
+        },
+        {
+          "config": "{\"name\":\"f445c851cab77877f9c1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":234.1291174502107,\"y\":536.422408335293,\"z\":25000,\"width\":163.00128430077962,\"height\":41.491236003834814,\"tabOrder\":24}},{\"id\":1,\"position\":{\"x\":0,\"y\":2140,\"z\":25000,\"width\":158,\"height\":41.491236003834814,\"tabOrder\":24}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measure.Pressure\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measure\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Pressure\"},\"Name\":\"_Measure.Pressure\",\"NativeReferenceName\":\"Pressure\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.pressure_in\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 41.49,
+          "width": 163.00,
+          "x": 234.13,
+          "y": 536.42,
+          "z": 25000.00
+        },
+        {
+          "config": "{\"name\":\"f618fa41d26fe1227900\",\"layouts\":[{\"id\":0,\"position\":{\"x\":918.1013221625867,\"y\":557.3755727189422,\"z\":42000,\"width\":77.21220054981018,\"height\":72.38643801544704,\"tabOrder\":41}},{\"id\":1,\"position\":{\"x\":244,\"y\":628,\"z\":42000,\"width\":77.21220054981018,\"height\":72.38643801544704,\"tabOrder\":41}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(current data.current.air_quality.no2)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"current data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.no2\"}},\"Function\":0},\"Name\":\"Sum(current data.current.air_quality.no2)\",\"NativeReferenceName\":\"NO2\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"current.air_quality.no2\"}},\"Function\":0}}}]},\"columnProperties\":{\"Sum(current data.current.air_quality.no2)\":{\"displayName\":\"NO2\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 72.39,
+          "width": 77.21,
+          "x": 918.10,
+          "y": 557.38,
+          "z": 42000.00
+        },
+        {
+          "config": "{\"name\":\"f873a903ff8426e3b511\",\"layouts\":[{\"id\":0,\"position\":{\"x\":906.0369158266789,\"y\":404.15761225291266,\"z\":47000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":46}},{\"id\":1,\"position\":{\"x\":277,\"y\":35,\"z\":47000,\"width\":16.890168870270976,\"height\":16.890168870270976,\"tabOrder\":46}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'oval'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measure\"}},\"Property\":\"O3 Color\"}}}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 16.89,
+          "width": 16.89,
+          "x": 906.04,
+          "y": 404.16,
+          "z": 47000.00
+        },
+        {
+          "config": "{\"name\":\"fd0be7cb5ccf99f6e064\",\"layouts\":[{\"id\":0,\"position\":{\"x\":57.63312618301814,\"y\":246.9991122129349,\"z\":4000,\"width\":325.21549774703095,\"height\":41.16651870215582,\"tabOrder\":3}},{\"id\":1,\"position\":{\"x\":0,\"y\":703,\"z\":4000,\"width\":324,\"height\":41.01265822784811,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"text\":{\"expr\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"current data\"}},\"Property\":\"current.condition.text\"}},\"Function\":3}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}},\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'middle'\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 41.17,
+          "width": 325.22,
+          "x": 57.63,
+          "y": 247.00,
+          "z": 4000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ],
+  "theme": "Custom954058919153737.json"
+}

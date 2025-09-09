@@ -1,0 +1,17 @@
+table Location
+	lineageTag: 34ab6cf3-44fd-479a-b547-57807e275683
+
+	column 'location.name'
+		lineageTag: 02b6e0f9-af3f-42a1-a233-cc51f3dd6740
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: current data[location.name]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Location = calculated
+		mode: import
+		source = SUMMARIZE('current data','current data'[location.name])
+
+	annotation PBI_Id = 82a38961f828406b93881f0ffe97b367
+

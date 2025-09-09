@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Wheather Power BI Project"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d1e3cd98-d0a0-4012-b57d-7ef2ad171636"
+  }
+}

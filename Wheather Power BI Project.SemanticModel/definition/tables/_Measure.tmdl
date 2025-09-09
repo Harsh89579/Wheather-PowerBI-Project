@@ -1,0 +1,182 @@
+table _Measure
+	lineageTag: 7b03791d-9e49-49d5-bd82-6b752353ea0f
+
+	measure curr_temp_c = SUM('current data'[current.temp_c])& "C"
+		lineageTag: af60f860-abba-4032-9d26-69e684268a95
+
+	measure Last_Updated_Date_curr = "Last Update, "&FORMAT(FIRSTNONBLANK('current data'[current.last_updated],""),"dd mmm")
+		lineageTag: 34b48a7c-bb69-455a-86ba-3a0eebb72d75
+
+	measure Wind_Speed = SUM('current data'[current.wind_kph])&" kph"
+		lineageTag: f9cf4331-0fda-46b9-a6e9-5490fc126066
+
+	measure Pressure = SUM('current data'[current.pressure_in])& " in"
+		lineageTag: 9b6cd48f-0ba6-4378-a7ae-74bcdefd8891
+
+	measure Visibility = SUM('current data'[current.vis_km]) &" km"
+		lineageTag: 289979b4-15cc-452e-9218-0252fd2f8f61
+
+	measure Precipitation = SUM('current data'[current.precip_in]) &" in"
+		lineageTag: 302393fb-c23b-4082-a477-d21efc4e9922
+
+	measure forcast_temp_c = AVERAGE('Forcast day data'[forecast.forecastday.day.avgtemp_c])& "C"
+		lineageTag: 50617c47-d286-470f-b3ce-ab2b986ccee5
+
+	measure Left_Value_current = 100 - SUM('Forcast day data'[forecast.forecastday.day.daily_chance_of_rain])
+		formatString: 0
+		lineageTag: f7489fa5-fb3d-49f5-9ac9-b7e33020add6
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'PM10 Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.pm10] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: 2d3aefb9-debf-436d-baa8-272c29dc965d
+
+	measure 'CO Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.co] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: ee6c9875-b4b7-49c9-8b00-202f1f44d694
+
+	measure 'O3 Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.o3] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: af6410eb-2d3e-453b-8d70-4ae6ad3227d2
+
+	measure 'PM2.5 Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.pm2_5] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: da1b47ea-a293-4a43-83e5-c8db9e0d4161
+
+	measure 'SO2 Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.so2] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: b9f54929-77c8-4701-9e12-2f4a5d381b32
+
+	measure 'NO2 Color' =
+			
+			VAR AQI =
+			    ROUND ( SELECTEDVALUE ( 'current data'[current.air_quality.no2] ), 0 )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        AQI <= 50, "#43d946",     -- Good (Green)
+			        AQI <= 100, "#fff570",    -- Moderate (Yellow)
+			        AQI <= 150, "#ff9800",    -- Poor (Orange)
+			        AQI <= 200, "#f44336",    -- Unhealthy (Red)
+			        AQI <= 300, "#9933ff",    -- Severe (Purple)
+			        "#495243"                 -- Hazardous (Dark Maroon)
+			    )
+		lineageTag: c51c2d89-e35e-49a5-be0c-d29ca62c0a88
+
+	measure 'Max Value' = 300
+		formatString: 0
+		lineageTag: a05095f7-ad0f-4dea-9d80-dda053618092
+
+	measure Left_value_PM10 = [Max Value]-SUM('current data'[current.air_quality.pm10])
+		lineageTag: ee8e159d-6672-43fc-acf4-b15e00e4c1a4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AQI_Status =
+			
+			VAR AQI = ROUND(SELECTEDVALUE('current data'[current.air_quality.pm10]), 0)
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        AQI <= 50, "Good",
+			        AQI <= 100, "Moderate",
+			        AQI <= 150, "Unhealthy for Sensitive",
+			        AQI <= 200, "Unhealthy",
+			        AQI <= 300, "Very Unhealthy",
+			        "Hazardous"
+			    )
+		lineageTag: 94d4116e-bfd8-4ba0-a99b-e86e51aa1491
+
+	measure AQI_Suggestion =
+			
+			VAR AQI = SELECTEDVALUE('current data'[current.air_quality.pm10])
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        AQI <= 50, "Air is clean and healthy",
+			        AQI <= 100, "Acceptable air quality, stay active",
+			        AQI <= 150, "Sensitive group should reduce outdoor time",
+			        AQI <= 200, "Limit prolonged outdoor exertion",
+			        AQI <= 300, "Avoid outdoor activity if possible",
+			        "Stay indoors, wear mask if outside"
+			    )
+		lineageTag: 72a2ca17-9db4-4670-863d-7f7f3a137e29
+
+	column Column
+		formatString: 0
+		lineageTag: d73dac76-1ded-405a-b2b8-1de58611ac41
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measure = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 952bcc1a9b804c4cbad4f2729f4a03c9
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

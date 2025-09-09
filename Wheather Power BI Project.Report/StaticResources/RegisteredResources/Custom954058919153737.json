@@ -1,0 +1,46 @@
+{
+  "name": "Custom",
+  "textClasses": {
+    "label": {
+      "color": "#FDF3E9"
+    },
+    "callout": {
+      "color": "#FAF8F7"
+    },
+    "title": {
+      "color": "#FFF9F4"
+    },
+    "header": {
+      "color": "#FFFDFB"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#9C8888"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 100
+          }
+        ]
+      }
+    }
+  }
+}

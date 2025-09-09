@@ -1,0 +1,223 @@
+relationship 86f2262d-a5fc-45d9-9149-c07fb58a93cb
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Lucknow data'.'location.localtime'
+	toColumn: LocalDateTable_95498cba-78bc-4fdd-a5bc-7e92a8924e35.Date
+
+relationship baee0fa9-de92-4514-ad93-c9f61880cc73
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Lucknow data'.'current.last_updated'
+	toColumn: LocalDateTable_3a9bcf00-8949-4234-a608-b350284c6aeb.Date
+
+relationship 30b1a412-62ca-4add-b18d-8a406c0371e1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Lucknow data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_07c0b332-e254-474c-a6ff-c3de2f18ac00.Date
+
+relationship 53ab6820-94a1-4ef0-ad8e-2fc17293ebf6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Lucknow data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_9b02936c-ed33-474d-ba39-326e1f697f65.Date
+
+relationship 6d811cb0-6f7e-4ea8-8e10-99c25a30cdd7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Kolkata data'.'location.localtime'
+	toColumn: LocalDateTable_6c7efed3-8878-487d-99d6-d0a41362ae5e.Date
+
+relationship 48153a2f-dc60-4f2a-ad02-cf204836e37a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Kolkata data'.'current.last_updated'
+	toColumn: LocalDateTable_0407aaca-62d9-4d29-a71c-a2fe495b72a4.Date
+
+relationship 5b743e81-eecb-42f5-adf2-fcfef988f1cd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Kolkata data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_94c953e9-16ed-426b-82fb-12142c916c70.Date
+
+relationship d447dc3e-8422-41d6-bbb2-aa135dc5ab99
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Kolkata data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_a19b6afe-4a6c-4b70-8c36-a4b6ff07f0ff.Date
+
+relationship b2fc5797-3f15-4aa9-a2bb-b22475cb41fc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Noida data'.'location.localtime'
+	toColumn: LocalDateTable_f704e33c-090d-4dd5-957d-97ede4964cf4.Date
+
+relationship b9efb090-7c83-471f-ac9e-ffbce5935598
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Noida data'.'current.last_updated'
+	toColumn: LocalDateTable_15feec2e-6893-43dd-9688-d271ef1d47bf.Date
+
+relationship 65cd3bad-cefd-4af8-afe7-89229b350014
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Noida data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_0041dd98-8b0b-44b0-8144-6ef756f5ae81.Date
+
+relationship 72e686ec-2d4c-424d-b952-266f5750f2f7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Noida data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_9748a72a-690f-4769-9e90-f81fb7da9318.Date
+
+relationship b34f57f1-4fbd-43c0-a0b6-887b27157bc8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Allahabad data'.'location.localtime'
+	toColumn: LocalDateTable_64b03d28-b867-4420-885a-93360a503e19.Date
+
+relationship 716e9fb6-e3f2-41a2-b1b1-0b8285b6b951
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Allahabad data'.'current.last_updated'
+	toColumn: LocalDateTable_54531c67-25c9-45dc-ac11-cf3ff22fe743.Date
+
+relationship dddd24d7-3254-4a4b-86d0-2d469e8f216e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Allahabad data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_2503946d-71c2-4e80-86aa-9550f7286bad.Date
+
+relationship 078a37d2-3741-4e30-8db7-f280675a172b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Allahabad data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_97f9f840-a0a5-4332-87fb-2f00e615cc3a.Date
+
+relationship 5511461a-dca8-4fe2-b855-962b3f10cb50
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Jaunpur data'.'location.localtime'
+	toColumn: LocalDateTable_31f4741a-f11e-4660-8234-7c78fe2021f8.Date
+
+relationship d9824fc4-d815-49a4-a751-e457e5c5ba3f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Jaunpur data'.'current.last_updated'
+	toColumn: LocalDateTable_91665dd2-9bbc-4cf0-b643-c42e4d4c9376.Date
+
+relationship b963d73a-698d-4af0-a5d6-7e75898ee414
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Jaunpur data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_67e9ce7a-d65b-4adf-858a-48a8f35444e6.Date
+
+relationship c2fcf37c-8658-4bff-9bd9-9e96cf8aa7bf
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Jaunpur data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_0819a327-b0a1-4907-9a2d-75d6fbd219fc.Date
+
+relationship 8ce09544-eb92-442f-b2e2-29dfff4c879c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Master table'.'location.localtime'
+	toColumn: LocalDateTable_5c347141-c08c-437f-b2b4-c32b39c2c408.Date
+
+relationship 96fc23d8-ee7c-4d0f-bb2f-c59987ec1d03
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Master table'.'current.last_updated'
+	toColumn: LocalDateTable_bd03ea7d-18bf-4e90-8673-560e9eeaf25c.Date
+
+relationship 7d3764eb-4090-4d0f-8e9b-39a81773dfe9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Master table'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_c56983c6-3a4a-4adf-a580-0f8143638e90.Date
+
+relationship e8e585ac-1b0f-47e0-9e4c-a7ceb404af50
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Master table'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_92fa2325-c453-4872-a6f6-60e0e16e469f.Date
+
+relationship dd48086e-c41e-4c84-a564-49a3a17878a8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'current data'.'location.localtime'
+	toColumn: LocalDateTable_0814b5eb-4e23-46cc-94e7-1f2865c1930e.Date
+
+relationship 73607c23-3d19-4d9c-8446-7350dccb3f1f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'current data'.'current.last_updated'
+	toColumn: LocalDateTable_bd009e2c-607b-4998-a4ee-ca1db33b028f.Date
+
+relationship 06a87e11-345b-4e22-9c50-238abe0e1699
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Forcast day data'.'location.localtime'
+	toColumn: LocalDateTable_af00b5cd-6dc3-4e73-b9be-3eecaa9d4e8c.Date
+
+relationship 34fdee54-cafb-4bc9-957e-f80e5175a527
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Forcast day data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_1cd18992-910c-49b2-952f-a009024f944f.Date
+
+relationship adb0d1e9-4541-41df-b03a-60adaadbd118
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Forcast hour data'.'location.localtime'
+	toColumn: LocalDateTable_abfce616-4da8-4d01-88c8-c3e24cbd3f29.Date
+
+relationship 9222ad56-3d29-479e-b6bd-31e87f392a55
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Forcast hour data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_a0817ac5-c39d-47f2-a408-323356691091.Date
+
+relationship c147a97d-ff68-7628-ff5e-852d773aa217
+	fromColumn: 'Forcast day data'.'location.name'
+	toColumn: Location.'location.name'
+
+relationship 228262e9-a72f-186f-0296-4aa7deba6c0d
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'current data'.'location.name'
+	toColumn: Location.'location.name'
+
+relationship c861e49d-ff94-d9d4-2852-2cc76d608759
+	fromColumn: 'Forcast hour data'.'location.name'
+	toColumn: Location.'location.name'
+
+relationship a0bbb80c-426c-4496-91ca-bfb93a34e472
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Mumbai data'.'location.localtime'
+	toColumn: LocalDateTable_07ca2959-0699-41c8-99f9-8af0b5125cce.Date
+
+relationship d5189cd8-8e9f-4846-8dcf-6abcfbfd966d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Mumbai data'.'current.last_updated'
+	toColumn: LocalDateTable_b62f845b-29a2-43a0-8a1a-04447f0ec864.Date
+
+relationship cb6a8e95-057d-47d5-8c44-594e8a301a9b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Mumbai data'.'forecast.forecastday.date'
+	toColumn: LocalDateTable_6367f059-ffeb-4d2f-a203-c1f033c6a54d.Date
+
+relationship 637fbcd8-0301-45b7-9e13-8f436cf86e05
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time'
+	toColumn: LocalDateTable_3fcefe8a-1775-4b4b-b581-bfc497b922a1.Date
+
+relationship AutoDetected_1d64f973-aa5e-45b1-99e8-f9137b28db65
+	fromColumn: 'Mumbai data'.'location.name'
+	toColumn: Location.'location.name'
+
+relationship AutoDetected_d18aad68-eff8-4502-b9ec-184a5dc2c100
+	isActive: false
+	fromColumn: 'Mumbai data'.'location.lat'
+	toColumn: 'current data'.'location.lat'
+
+relationship AutoDetected_9cb99d43-1d5b-4682-9cf0-0edd067f2fad
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time_epoch'
+	toColumn: 'Lucknow data'.'forecast.forecastday.hour.time_epoch'
+
+relationship AutoDetected_ae6f51f0-5da8-487d-9f3f-00add9e1bd30
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time_epoch'
+	toColumn: 'Kolkata data'.'forecast.forecastday.hour.time_epoch'
+
+relationship AutoDetected_3a3d9f44-cf1f-45ce-83cc-40be4a73b732
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time_epoch'
+	toColumn: 'Noida data'.'forecast.forecastday.hour.time_epoch'
+
+relationship AutoDetected_1ea5735d-bd45-405f-99da-ec30f5a7a74f
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time_epoch'
+	toColumn: 'Allahabad data'.'forecast.forecastday.hour.time_epoch'
+
+relationship AutoDetected_d77e3722-9509-43df-82a2-8b71f3745ae5
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Mumbai data'.'forecast.forecastday.hour.time_epoch'
+	toColumn: 'Jaunpur data'.'forecast.forecastday.hour.time_epoch'
+

@@ -1,0 +1,66 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Lucknow data","Kolkata data","Noida data","Allahabad data","Jaunpur data","Master table","current data","Forcast day data","Forcast hour data","Mumbai data"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.145.1262.0 (25.07)+10bdeda5ab0db954b2cf824e7a117ad7cee97f88
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Lucknow data'
+ref table DateTableTemplate_68d502eb-bb68-4248-b0b7-ce802282a051
+ref table LocalDateTable_95498cba-78bc-4fdd-a5bc-7e92a8924e35
+ref table LocalDateTable_3a9bcf00-8949-4234-a608-b350284c6aeb
+ref table LocalDateTable_07c0b332-e254-474c-a6ff-c3de2f18ac00
+ref table LocalDateTable_9b02936c-ed33-474d-ba39-326e1f697f65
+ref table 'Kolkata data'
+ref table LocalDateTable_6c7efed3-8878-487d-99d6-d0a41362ae5e
+ref table LocalDateTable_0407aaca-62d9-4d29-a71c-a2fe495b72a4
+ref table LocalDateTable_94c953e9-16ed-426b-82fb-12142c916c70
+ref table LocalDateTable_a19b6afe-4a6c-4b70-8c36-a4b6ff07f0ff
+ref table 'Noida data'
+ref table LocalDateTable_f704e33c-090d-4dd5-957d-97ede4964cf4
+ref table LocalDateTable_15feec2e-6893-43dd-9688-d271ef1d47bf
+ref table LocalDateTable_0041dd98-8b0b-44b0-8144-6ef756f5ae81
+ref table LocalDateTable_9748a72a-690f-4769-9e90-f81fb7da9318
+ref table 'Allahabad data'
+ref table LocalDateTable_64b03d28-b867-4420-885a-93360a503e19
+ref table LocalDateTable_54531c67-25c9-45dc-ac11-cf3ff22fe743
+ref table LocalDateTable_2503946d-71c2-4e80-86aa-9550f7286bad
+ref table LocalDateTable_97f9f840-a0a5-4332-87fb-2f00e615cc3a
+ref table 'Jaunpur data'
+ref table LocalDateTable_31f4741a-f11e-4660-8234-7c78fe2021f8
+ref table LocalDateTable_91665dd2-9bbc-4cf0-b643-c42e4d4c9376
+ref table LocalDateTable_67e9ce7a-d65b-4adf-858a-48a8f35444e6
+ref table LocalDateTable_0819a327-b0a1-4907-9a2d-75d6fbd219fc
+ref table 'Master table'
+ref table LocalDateTable_5c347141-c08c-437f-b2b4-c32b39c2c408
+ref table LocalDateTable_bd03ea7d-18bf-4e90-8673-560e9eeaf25c
+ref table LocalDateTable_c56983c6-3a4a-4adf-a580-0f8143638e90
+ref table LocalDateTable_92fa2325-c453-4872-a6f6-60e0e16e469f
+ref table 'current data'
+ref table LocalDateTable_0814b5eb-4e23-46cc-94e7-1f2865c1930e
+ref table LocalDateTable_bd009e2c-607b-4998-a4ee-ca1db33b028f
+ref table 'Forcast day data'
+ref table LocalDateTable_af00b5cd-6dc3-4e73-b9be-3eecaa9d4e8c
+ref table LocalDateTable_1cd18992-910c-49b2-952f-a009024f944f
+ref table 'Forcast hour data'
+ref table LocalDateTable_abfce616-4da8-4d01-88c8-c3e24cbd3f29
+ref table LocalDateTable_a0817ac5-c39d-47f2-a408-323356691091
+ref table Location
+ref table 'Mumbai data'
+ref table LocalDateTable_07ca2959-0699-41c8-99f9-8af0b5125cce
+ref table LocalDateTable_b62f845b-29a2-43a0-8a1a-04447f0ec864
+ref table LocalDateTable_6367f059-ffeb-4d2f-a203-c1f033c6a54d
+ref table LocalDateTable_3fcefe8a-1775-4b4b-b581-bfc497b922a1
+ref table _Measure
+
+ref cultureInfo en-US
+
